@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Byte Kotla | Developer & Merchant Verification Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #2563eb; --dark: #0f172a; --text: #334155; --light: #f1f5f9; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { line-height: 1.6; color: var(--text); background: var(--light); }
+        .container { max-width: 900px; margin: auto; padding: 20px; }
+        
+        /* Developer Notice Box */
+        .dev-notice { background: #fff7ed; border: 2px solid #fb923c; padding: 25px; border-radius: 15px; margin-bottom: 30px; color: #9a3412; }
+        .dev-notice h3 { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+
+        header { background: white; padding: 50px 0; text-align: center; border-bottom: 4px solid var(--primary); border-radius: 0 0 30px 30px; }
+        h1 { font-size: 2.8rem; color: var(--dark); font-weight: 800; letter-spacing: -1.5px; }
+        .tagline { color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; margin-top: 5px; }
+        
+        section { background: white; padding: 35px; margin-top: 25px; border-radius: 25px; shadow: 0 4px 20px rgba(0,0,0,0.05); }
+        h2 { color: var(--dark); font-size: 1.6rem; margin-bottom: 20px; border-left: 6px solid var(--primary); padding-left: 15px; }
+        
+        .id-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; background: #f8fafc; padding: 25px; border-radius: 20px; border: 1px solid #e2e8f0; }
+        .id-label { font-size: 10px; font-weight: 800; color: var(--primary); text-transform: uppercase; margin-bottom: 4px; }
+        .id-value { font-size: 1rem; font-weight: 700; color: var(--dark); }
+
+        .app-preview { text-align: center; padding: 30px; background: var(--dark); color: white; border-radius: 25px; margin-top: 30px; }
+        .status-tag { background: #3b82f6; color: white; padding: 4px 12px; border-radius: 50px; font-size: 12px; font-weight: 600; }
+
+        footer { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>GLOBAL BYTE KOTLA</h1>
+        <p class="tagline">Mobile-First Food Technology Startup</p>
+    </div>
+</header>
+
+<div class="container">
+    
+    <div class="dev-notice">
+        <h3>⚠️ ATTENTION PAYU COMPLIANCE TEAM</h3>
+        <p><strong>Integration Requirement:</strong> This business is <u>strictly an Android Application-based service</u>. We do not operate a consumer-facing e-commerce website. This portal is created solely for <strong>Merchant Identification and Document Verification</strong> as required by RBI/PayU.</p>
+        <p style="margin-top: 10px;"><strong>API Key Request:</strong> We require the <strong>Production API Keys (Merchant Key & Salt)</strong> to finalize the PayU SDK integration inside our Android Studio environment. The app link will be submitted to PayU for final audit once the payment module is activated with live keys.</p>
+    </div>
+
+    <section id="merchant">
+        <h2>Merchant Identification</h2>
+        <div class="id-grid">
+            <div class="id-item">
+                <p class="id-label">Registered Proprietor</p>
+                <p class="id-value">Rakesh Kumar</p>
+            </div>
+            <div class="id-item">
+                <p class="id-label">FSSAI License No.</p>
+                <p class="id-value">20926009000140</p>
+            </div>
+            <div class="id-item" style="grid-column: span 2;">
+                <p class="id-label">Registered Business Address</p>
+                <p class="id-value">VILL KOTLA PO JEORI TEH RAMPUR DISTT SHIMLA HP, Shimla Town, Himachal Pradesh - 172101</p>
+            </div>
+            <div class="id-item">
+                <p class="id-label">Operational Email</p>
+                <p class="id-value">himachali3210@gmail.com</p>
+            </div>
+            <div class="id-item">
+                <p class="id-label">Support Contact</p>
+                <p class="id-value">+91 6230828694</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="app-preview">
+        <span class="status-tag">APP UNDER INTEGRATION</span>
+        <h3 style="margin: 15px 0;">Android App-Only Ecosystem</h3>
+        <p style="opacity: 0.8; font-size: 0.9rem;">Global Byte Kotla operates as a cloud-kitchen where customers select meals and pay exclusively through the mobile application. The website serves only as a legal anchor for policies and contact details.</p>
+    </div>
+
+    <section>
+        <h2>Compliance Policies (A-Z)</h2>
+        <div style="margin-bottom: 20px;">
+            <p><strong>Pricing Policy:</strong> Meals range from ₹120 to ₹250. Payments are processed in INR via PayU SDK.</p>
+            <p style="margin-top: 10px;"><strong>Refund & Cancellation:</strong> Users can cancel before order acceptance. Refunds for technical failures are processed via PayU within 5-7 working days.</p>
+            <p style="margin-top: 10px;"><strong>Shipping Policy:</strong> Hyper-local delivery (2km radius) within 45 minutes of order confirmation.</p>
+            <p style="margin-top: 10px;"><strong>Privacy:</strong> We follow a No-GPS policy. Data is used solely for order fulfillment and is never shared.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Global Byte Kotla | Merchant Verification Portal</p>
+    <p style="font-size: 0.7rem; margin-top: 5px;">Created for PayU Merchant Onboarding Process</p>
+</footer>
+
+</body>
+</html>
